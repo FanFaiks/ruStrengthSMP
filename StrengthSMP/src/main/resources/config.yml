@@ -31,7 +31,7 @@ shield_duration: 15
 crossbow_duration: 15
 bow_beams: 3              # Количество лучей
 
-# Требования для ультимейта (ударов/попаданий)
+# Требования для ульты (ударов/попаданий)
 sword_ultimate: 5
 axe_ultimate: 7
 trident_ultimate: 3
