@@ -6,7 +6,7 @@ minimum_strength_to_activate_ability: 5   # Мин. сила для ультим
 minimum_strength_to_have_passive: 0       # Мин. сила для пассивки
 
 show_duration_in_actionbar: true    # Показывать таймер в action bar
-stun_axe_duration: 1                # Длительность оглушения (сек)
+stun_axe_duration: 1                # Длительность оглушения (секунды)
 sword_ultimate_multiplier: 1.5      # Множитель урона ультимейта меча
 mace_cooldown: 30                   # Кулдаун булавы (сек, 0 = выкл)
 no_strength: true                   # Запретить зелье силы
